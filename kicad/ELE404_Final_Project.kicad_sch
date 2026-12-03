@@ -3485,7 +3485,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "C:\\Users\\taosq\\Downloads\\nmos_t.txt"
+		(property "Sim.Library" "nmos_t.txt"
 			(at 180.34 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3974,7 +3974,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "C:\\Users\\taosq\\Downloads\\nmos_t.txt"
+		(property "Sim.Library" "nmos_t.txt"
 			(at 91.44 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4883,7 +4883,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "C:\\Users\\taosq\\Downloads\\nmos_t.txt"
+		(property "Sim.Library" "nmos_t.txt"
 			(at 234.95 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -5946,7 +5946,7 @@
 				)
 			)
 		)
-		(property "Sim.Library" "C:\\Users\\taosq\\Downloads\\nmos_t.txt"
+		(property "Sim.Library" "nmos_t.txt"
 			(at 134.62 58.42 0)
 			(hide yes)
 			(show_name no)
