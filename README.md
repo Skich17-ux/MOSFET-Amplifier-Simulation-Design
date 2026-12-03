@@ -20,6 +20,8 @@ Single 3.3 V supply, AC-coupled 10 mVpp input, 50 ohm source, 10 kohm || 2 pF lo
 
 The design meets six of the seven specifications. The output swing is just under target because the high overall gain drives the output into compression at the maximum 10 mVpp input. The full discussion is in the report.
 
+Note: component values in the schematic file may differ slightly from the final values in the report.
+
 ## Architecture
 - **Stages 1-3:** NMOS common-source amplifiers with resistor-divider biasing (about 21-22 dB each).
 - **Stage 4:** NMOS common-drain (source follower) output buffer so the amplifier can drive the 10 kohm load without losing much gain.
